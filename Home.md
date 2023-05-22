@@ -9,6 +9,7 @@
 
 * [사용자 가이드](https://github.com/Sunghaeun/OSS_teamproject/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B0%80%EC%9D%B4%EB%93%9C)
 * [프로젝트 참여자](https://github.com/Sunghaeun/OSS_teamproject/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
+* [자주 묻는 질문](https://github.com/Sunghaeun/OSS_teamproject/wiki/%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8)
 
 
 ***
