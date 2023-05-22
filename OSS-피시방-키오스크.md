@@ -1,5 +1,3 @@
-# OSS 피시방 키오스크
-
 ![](https://png.pngtree.com/template/20220215/ourmid/pngtree-original-3d-internet-cafe-e-sports-logo-prototype-image_749575.jpg)
 
 ***
