@@ -7,9 +7,9 @@
 ## 📖 목차
 
 ## 1. 👐 서비스 상세 구현 
+
 * [서비스 상세](https://github.com/Sunghaeun/OSS_teamproject/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%86%8C%EA%B0%9C)
 
-* [사용자 가이드](https://github.com/Sunghaeun/OSS_teamproject/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ## 2. 📖 사용 방법 
 
